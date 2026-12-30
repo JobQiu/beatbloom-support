@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100f1d">
+<meta name="referrer" content="no-referrer">
+<title>BeatBloom · How can we help? | 合拍 · 使用帮助</title>
+<style>
+:root{color-scheme:dark;--ink:#100f1d;--text:#f8f6ff;--body:#cdcbd9;--mint:#83ead1;--gold:#ffbb7b;--line:#ffffff21}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 50% 26rem at 90% 0,#35213c66,transparent),var(--ink);color:var(--text);font:17px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",system-ui,sans-serif}
+article{max-width:50rem;margin:auto;padding:max(1.1rem,env(safe-area-inset-top)) clamp(1rem,5vw,3rem) max(2rem,env(safe-area-inset-bottom))}
+html[data-locale=en] #zh,html[data-locale=zh] #en{display:none}
+header,nav,footer,.brand,summary{display:flex;align-items:center}
+header,footer,summary{justify-content:space-between;gap:.6rem}
+header,footer{flex-wrap:wrap}
+header{padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,summary:hover{color:var(--gold)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:4px;border-radius:6px}
+.brand{color:var(--text);font-size:1.15rem;font-weight:750;letter-spacing:-.04em;text-decoration:none;gap:.45rem}
+.brand svg{width:1.95rem;height:1.95rem;color:var(--gold)}
+nav{gap:1rem;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.switch{border:1px solid var(--line);padding:0 .88rem;border-radius:32px;color:var(--text)}
+h1,h2,p{margin:0}
+.intro{padding:clamp(2rem,7vw,3.8rem) 0 2rem}
+.eyebrow{color:var(--gold);font-weight:680;font-size:.88rem;letter-spacing:.05em}
+.eyebrow b{padding:0 .3rem}
+h1{margin:.32rem 0 1rem;font-size:clamp(2.25rem,7vw,3.65rem);line-height:1.14;letter-spacing:-.047em;text-wrap:balance}
+:lang(zh-Hans) h1{letter-spacing:-.02em}
+h2,summary{font-weight:670;line-height:1.43;font-size:clamp(1.06rem,3vw,1.22rem);letter-spacing:-.012em}
+p{color:var(--body);max-width:68ch;text-wrap:pretty}
+p+p{margin-top:.8em}
+strong{color:var(--text);font-weight:620}
+:lang(zh-Hans) p{line-height:1.85}
+section,details{border-top:1px solid var(--line)}
+section{padding:1.45rem 0}
+h2{margin:0 0 .55rem}
+summary{cursor:pointer;padding:1.3rem 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--mint);font-size:1.5rem;font-weight:420;line-height:1}
+details[open] summary{padding-bottom:.65rem;color:var(--gold)}
+details[open] summary::after{content:"−"}
+details[open]{padding-bottom:1.3rem}
+aside{padding:clamp(1.1rem,4vw,1.65rem);margin:1.2rem 0 1.8rem;background:linear-gradient(115deg,#193033,#202534);border:1px solid #82ebd124;border-radius:1.35rem}
+.email{display:inline-block;max-width:100%;overflow-wrap:anywhere;padding-top:.75rem;font-weight:650}
+footer{font-size:.9rem;color:var(--body)}
+@media(max-width:390px){.brand{font-size:1rem;gap:.3rem}.brand svg{width:1.6rem}nav{gap:.75rem;font-size:.87rem}.switch{padding:0 .6rem}}
+</style>
+<script>
+function selectLanguage(){
+  const zh=location.hash==='#zh'||(location.hash!=='#en'&&/^zh/i.test(navigator.language));
+  document.documentElement.dataset.locale=zh?'zh':'en';
+  document.documentElement.lang=zh?'zh-Hans':'en';
+}
+selectLanguage();
+window.addEventListener('hashchange',()=>{selectLanguage();window.scrollTo(0,0)});
+</script>
+</head>
+<body>
+<main>
+<article id="en" lang="en">
+<header>
+<a class="brand" href="index.html#en"><svg aria-hidden="true" viewBox="-22 -22 44 44"><g fill="currentColor"><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(0)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(60)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(120)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(180)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(240)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(300)"/></g><circle r="6.7" fill="var(--ink)"/><circle r="3.4" fill="var(--mint)"/></svg>BeatBloom</a>
+<nav><a href="privacy.html#en">Privacy</a><a class="switch" href="#zh" lang="zh-Hans">简体中文</a></nav>
+</header>
+<div class="intro">
+<span class="eyebrow">BeatBloom <b>·</b> iPhone</span>
+<h1>How can we help?</h1>
+<p>Start with a song, adjust the cues or build a timed mix. Here’s where to find each control in BeatBloom for iPhone.</p>
+</div>
+<div class="topics">
+<details open><summary>How do I try one song?</summary><p>Open <strong>Learn the lift</strong> on the home screen for an introduction. In <strong>Library</strong>, search by title, style or artist. Select a song and a level, then tap <strong>Start session</strong>. You can watch the opening cues before following along.</p>
+<p>Closing petals mark a lift. Open petals mark a release. The curves and percentages are timing guides. BeatBloom does not measure your muscles or provide medical advice. Pause whenever you need to.</p></details>
+<details><summary>How can I fit a mix into a few minutes?</summary><p>Tap <strong>Timed mix</strong> and choose a target from 1 to 30 minutes. Random draws from the library. Liked plays your saved favorites and can repeat them after a full pass. For you compares the sound of built-in tracks with your music ratings on this iPhone.</p>
+<p>The preview adds up complete songs. It can run a little shorter or longer than your target. Breaks between songs are extra. Tap <strong>Reshuffle</strong> for another selection, or open <strong>Playlist</strong> on the home screen to put individual songs in order.</p></details>
+<details><summary>What if I like the song but the level is too hard?</summary><p>On the finish screen, tap <strong>Like</strong> for the music and <strong>Too hard</strong> for the difficulty. These answers are independent. The suggested level moves down one step, within levels 1–9. Too hard also pauses autoplay. You can always pick a level yourself.</p>
+<p><strong>Not for me</strong> keeps a song out of future timed shuffles. To bring it back, find it in Library and tap its heart.</p></details>
+<details><summary>What if the cues feel late or I hear nothing?</summary><p>Select the song and tap <strong>Timing → Play and tap along</strong>. Tap four times with the beat. For a small adjustment, use Earlier or Later in 50-millisecond steps, then tap <strong>Save timing</strong>. The change applies to this song.</p>
+<p>If playback is silent, check media volume and the selected audio output. Try a built-in song through your iPhone speaker to rule out a Bluetooth or file issue.</p></details>
+<details><summary>Where are my progress and widget?</summary><p>After a built-in song ends, tap <strong>Log this session</strong> if you followed along. Tap the level badge on the home screen to check your time, XP and streak. A timed mix sets the length of a playlist. Your daily goal is a separate setting.</p>
+<p>To add the widget, open BeatBloom once, then search for <strong>BeatBloom Progress</strong> or <strong>合拍进度</strong> in the iPhone Home Screen widget gallery. If you prefer to keep your progress out of view, remove the widget. Your practice log stays in the app.</p></details>
+<details><summary>Can I keep my favorites private?</summary><p>Yes. Tap a heart and choose <strong>Keep private</strong>. The filled heart reflects your choice on this iPhone. The number counts public votes and may be unavailable offline. To retry, refresh Library while online.</p>
+<p><strong>Share for this session</strong> requires iCloud. If you choose it at the first heart prompt, the current like and new likes count toward public totals. Earlier private favorites stay private. Other clients can link shared songs to one pseudonymous ID. See the <a href="privacy.html#en">privacy policy</a>.</p></details>
+<details><summary>How do I stop sharing or remove public likes?</summary><p>To stop new sharing, open <strong>… → Sharing likes → Stop sharing and cancel pending changes</strong>. Existing public votes remain. While sharing is active, unliking a song also withdraws its public vote after a successful update. In private mode it changes only your local favorite.</p>
+<p>To delete the entire public record, connect to the internet with the same iCloud account. Open <strong>… → Like settings</strong> (or <strong>Sharing likes</strong>), then tap <strong>Remove all public likes → Remove all</strong>. This stops sharing here and removes that account’s public likes across devices. Your local favorites stay intact. Check the confirmation in the app. If removal cannot be confirmed, check your connection and iCloud sign-in, then try again.</p></details>
+<details><summary>Can I use my own music?</summary><p>Choose <strong>… → Use my music</strong>. Select an audio file you have permission to use, at least five seconds long and playable on this iPhone. Try MP3, M4A or WAV. If a file is stored online, download it first. Custom cues last for the current app session and do not earn XP or count toward your log.</p></details>
+<details><summary>How do I switch languages?</summary><p>Tap the <strong>…</strong> menu on the home screen, then choose English or 简体中文. For the in-app guide, choose <strong>How to follow</strong>.</p></details>
+</div>
+<aside>
+<h2>Contact support</h2>
+<p>Tell us your iPhone model, iOS version, song title and what happened. Please leave out passwords, verification codes and private health details.</p>
+<a class="email" href="mailto:congminqi@gmail.com">congminqi@gmail.com</a>
+</aside>
+<footer><span>BeatBloom 1.0 · congmin qiu</span><a href="privacy.html#en">Read the privacy policy →</a></footer>
+</article>
+<article id="zh" lang="zh-Hans">
+<header>
+<a class="brand" href="index.html#zh"><svg aria-hidden="true" viewBox="-22 -22 44 44"><g fill="currentColor"><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(0)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(60)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(120)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(180)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(240)"/><ellipse cy="-11" rx="5.9" ry="9.3" transform="rotate(300)"/></g><circle r="6.7" fill="var(--ink)"/><circle r="3.4" fill="var(--mint)"/></svg>BeatBloom</a>
+<nav><a href="privacy.html#zh">隐私政策</a><a class="switch" href="#en" lang="en">English</a></nav>
+</header>
+<div class="intro">
+<span class="eyebrow">合拍 <b>·</b> iPhone</span>
+<h1>使用帮助</h1>
+<p>从一首歌开始，调整提示的拍点，或者按时间安排一组音乐。这里介绍 iPhone 版合拍的常用功能。</p>
+</div>
+<div class="topics">
+<details open><summary>第一次打开，怎样试练一首歌？</summary><p>先点首页的<strong>「找到盆底肌」</strong>看入门示范。在<strong>「曲库」</strong>里按歌名、曲风或作曲家搜索，选好歌曲和难度，点<strong>「开始跟练」</strong>。可以先看几拍，再决定是否跟练。</p>
+<p>花瓣合拢提示轻提，展开提示放松。曲线和百分比是节奏示意。合拍不测量身体活动，也不提供医疗建议。需要休息时可以随时暂停。</p></details>
+<details><summary>只有几分钟，怎么配歌？</summary><p>点<strong>「按时长练」</strong>，选择 1 至 30 分钟的目标。「随机」从曲库中选歌。「喜欢」播放你收藏的歌，全部播完后可重复。「推荐」会在 iPhone 上根据内置歌曲的声音特征和你的音乐评价选歌。</p>
+<p>预览显示整首歌曲的合计时长，可能比目标稍短或稍长，曲间休息另算。可以点<strong>「换一组」</strong>，或返回首页点<strong>「歌单」</strong>，自己安排播放顺序。</p></details>
+<details><summary>喜欢这首歌，但觉得太难怎么办？</summary><p>听完后，歌曲评价选<strong>「喜欢」</strong>，难度评价选<strong>「太难了」</strong>。两项互不影响。下次这首歌的建议难度会调低一级，最低 1 级，最高 9 级。「太难了」也会暂停连播。你始终可以自己选级。</p>
+<p>选<strong>「不喜欢」</strong>后，以后按时长随机选歌会跳过这首歌。想重新加入时，可以在曲库找到它并点爱心。</p></details>
+<details><summary>提示偏晚或没有声音怎么办？</summary><p>选好歌曲，点<strong>「调整拍点」→「播放音乐，开始点拍」</strong>，跟着主拍连点四次。也可以点「提前」或「延后」，每次微调 50 毫秒。最后点<strong>「保存拍点」</strong>，只会改变这首歌的提示时间。</p>
+<p>如果听不到音乐，先检查媒体音量和音频输出设备。可以改用 iPhone 扬声器试听内置歌曲，帮助判断是否与蓝牙或音频文件有关。</p></details>
+<details><summary>怎样查看进度和添加小组件？</summary><p>跟完一首内置曲后，点<strong>「跟上了，记录本次」</strong>确认打卡。点首页的等级标记可查看时长、经验值和连续天数。「按时长练」决定这次歌单有多长，每日目标是另一项设置。</p>
+<p>打开过一次合拍后，在 iPhone 主屏幕的小组件图库中搜索<strong>「合拍进度」</strong>或 <strong>BeatBloom Progress</strong>。如果不想在主屏幕展示进度，移除小组件即可，应用内的练习记录会保留。</p></details>
+<details><summary>喜欢的歌曲可以只留在本机吗？</summary><p>可以。点爱心后选择<strong>「仅保存在本机」</strong>。实心爱心表示你在这台 iPhone 上喜欢这首歌。数字是公开点赞总数，离线时可能不显示，联网后刷新曲库即可重试。</p>
+<p>选择<strong>「本次打开期间分享」</strong>需要登录 iCloud。在首次点赞提示中选择分享后，这个赞和后续新增的赞会计入公开总数。之前的本机收藏不会一并上传。其他客户端可通过同一个化名标识关联已公开的曲目。详见<a href="privacy.html#zh">隐私政策</a>。</p></details>
+<details><summary>怎样停止分享或撤回公开的赞？</summary><p>点<strong>「…」→「正在分享点赞」→「停止分享并取消待处理的更改」</strong>即可停止分享。已公开的赞仍会保留。分享开启时，取消喜欢某首歌并成功同步后也会撤回该赞。未开启分享时，取消喜欢只会改变本机收藏。</p>
+<p>要删除整条公开记录，请使用同一个 iCloud 账户联网。打开<strong>「…」→「点赞设置」</strong>（分享时为<strong>「正在分享点赞」</strong>），再点<strong>「撤回所有公开点赞」→「全部撤回」</strong>。此操作会停止本机分享，撤回此账户在所有设备上公开的赞，保留本机收藏。请查看应用内的确认结果。若无法确认，请检查网络与 iCloud 登录状态后重试。</p></details>
+<details><summary>可以用自己的音乐吗？</summary><p>点<strong>「…」→「用自己的音乐编谱」</strong>，选择你有权使用、能在这台 iPhone 播放且至少 5 秒的音频，例如 MP3、M4A 或 WAV。如果文件在云端，请先下载。自编谱仅在本次打开期间有效，不计入经验值或练习记录。</p></details>
+<details><summary>如何切换语言？</summary><p>点首页右上角的<strong>「…」</strong>，选择「简体中文」或「English」。菜单中也可以打开<strong>「跟练说明」</strong>。</p></details>
+</div>
+<aside>
+<h2>联系支持</h2>
+<p>请告诉我们 iPhone 机型、iOS 版本、涉及的歌曲和出现问题的步骤。请勿提供密码、验证码或私人健康信息。</p>
+<a class="email" href="mailto:congminqi@gmail.com">congminqi@gmail.com</a>
+</aside>
+<footer><span>BeatBloom 1.0 · congmin qiu</span><a href="privacy.html#zh">阅读隐私政策 →</a></footer>
+</article>
+</main>
+</body>
+</html>
